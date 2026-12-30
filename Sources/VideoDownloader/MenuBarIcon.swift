@@ -1,6 +1,8 @@
 import AppKit
 
 /// 選單列的鵝頭，形狀和 app 圖示相同。下載時外面多一圈進度
+///
+/// 鵝的圖形不在 MIT 授權範圍內，請見 README 的授權說明
 enum MenuBarIcon {
     static func image(fraction: Double?) -> NSImage {
         let size = fraction == nil ? NSSize(width: 19, height: 18) : NSSize(width: 20, height: 20)

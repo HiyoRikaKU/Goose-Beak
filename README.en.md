@@ -152,4 +152,6 @@ Only download videos you have the right to download, and follow each site's term
 
 ## License
 
-[MIT](LICENSE)
+The code is released under the [MIT](LICENSE) license.
+
+The goose icon and character are not covered by that license and remain © Hiyori. This includes the app icon, the menu bar icon, and the shape data that draws them. If you publish a modified version, please use your own icon.

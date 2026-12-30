@@ -152,4 +152,6 @@ scripts/make_screenshots.sh                     # 重新產生 README 的截圖
 
 ## 授權
 
-[MIT](LICENSE)
+程式碼採用 [MIT](LICENSE) 授權
+
+鵝的圖示和角色不在授權範圍內，著作權歸 Hiyori 所有，包含 app 圖示、選單列圖示和產生它們的圖形資料，如果要發布自己修改的版本，請換成你自己的圖示

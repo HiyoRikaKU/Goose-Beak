@@ -1,5 +1,7 @@
 """產生 Resources/AppIcon.icon，可以用 Xcode 附的 Icon Composer 打開修改。
-執行：python3 scripts/make_icon.py"""
+執行：python3 scripts/make_icon.py
+
+鵝的圖形不在 MIT 授權範圍內，請見 README 的授權說明"""
 import json
 import math
 from pathlib import Path
