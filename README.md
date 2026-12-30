@@ -38,9 +38,11 @@
    brew install yt-dlp ffmpeg deno
    ```
 
-2. 下載這個 repo，在資料夾裡打包
+2. 下載這個 repo 並打包
 
    ```bash
+   git clone https://github.com/HiyoRikaKU/Goose-Beak.git
+   cd Goose-Beak
    scripts/build_app.sh
    ```
 
@@ -154,4 +156,4 @@ scripts/make_screenshots.sh                     # 重新產生 README 的截圖
 
 程式碼採用 [MIT](LICENSE) 授權
 
-鵝的圖示和角色不在授權範圍內，著作權歸 Hiyori 所有，包含 app 圖示、選單列圖示和產生它們的圖形資料，如果要發布自己修改的版本，請換成你自己的圖示
+鵝的圖示和角色不在授權範圍內，著作權歸 HiyoRikaKU 所有，包含 app 圖示、選單列圖示和產生它們的圖形資料，如果要發布自己修改的版本，請換成你自己的圖示

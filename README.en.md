@@ -40,9 +40,11 @@ For now you build the app yourself. You need macOS 15 or later, Xcode 26 or late
    brew install yt-dlp ffmpeg deno
    ```
 
-2. Download this repo and build the app from its folder:
+2. Download this repo and build the app:
 
    ```bash
+   git clone https://github.com/HiyoRikaKU/Goose-Beak.git
+   cd Goose-Beak
    scripts/build_app.sh
    ```
 
@@ -154,4 +156,4 @@ Only download videos you have the right to download, and follow each site's term
 
 The code is released under the [MIT](LICENSE) license.
 
-The goose icon and character are not covered by that license and remain © Hiyori. This includes the app icon, the menu bar icon, and the shape data that draws them. If you publish a modified version, please use your own icon.
+The goose icon and character are not covered by that license and remain © HiyoRikaKU. This includes the app icon, the menu bar icon, and the shape data that draws them. If you publish a modified version, please use your own icon.
