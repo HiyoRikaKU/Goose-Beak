@@ -1,0 +1,11 @@
+# 編譯產物
+.build/
+.swiftpm/
+dist/
+*.xcodeproj
+
+# 只留在自己電腦上的檔案，例如設計稿和筆記
+local/
+
+__pycache__/
+.DS_Store
