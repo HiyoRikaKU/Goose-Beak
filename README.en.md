@@ -32,27 +32,28 @@ The app's interface is in Traditional Chinese. Button names below are followed b
 
 ## Install
 
-For now you build the app yourself. You need macOS 15 or later, Xcode 26 or later, and [Homebrew](https://brew.sh).
+For Macs with Apple silicon running macOS 15 or later.
 
-1. Install the tools it uses:
+1. Install the tools it uses with [Homebrew](https://brew.sh):
 
    ```bash
    brew install yt-dlp ffmpeg deno
    ```
 
-2. Download this repo and build the app:
+2. Download the zip from [Releases](https://github.com/HiyoRikaKU/Goose-Beak/releases/latest), unzip it, and drag 鵝嘴 to Applications.
 
-   ```bash
-   git clone https://github.com/HiyoRikaKU/Goose-Beak.git
-   cd Goose-Beak
-   scripts/build_app.sh
-   ```
+3. The first time you open it, macOS says it cannot verify the app, because it is not notarized by Apple. Go to System Settings → Privacy & Security, scroll down to Security, and click Open Anyway.
 
-3. Copy it to Applications:
+### Build it yourself
 
-   ```bash
-   cp -R dist/鵝嘴.app /Applications/
-   ```
+You need Xcode 26 or later. macOS does not block an app you build yourself.
+
+```bash
+git clone https://github.com/HiyoRikaKU/Goose-Beak.git
+cd Goose-Beak
+scripts/build_app.sh
+cp -R dist/鵝嘴.app /Applications/
+```
 
 ## Usage
 

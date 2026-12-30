@@ -30,27 +30,28 @@
 
 ## 安裝
 
-目前需要自己編譯，請先準備 macOS 15 以上、Xcode 26 以上和 [Homebrew](https://brew.sh/zh-tw/)
+適用 macOS 15 以上、Apple 晶片的 Mac
 
-1. 安裝需要的工具
+1. 用 [Homebrew](https://brew.sh/zh-tw/) 安裝需要的工具
 
    ```bash
    brew install yt-dlp ffmpeg deno
    ```
 
-2. 下載這個 repo 並打包
+2. 到 [Releases](https://github.com/HiyoRikaKU/Goose-Beak/releases/latest) 下載 zip，解壓縮後把「鵝嘴」拖到「應用程式」
 
-   ```bash
-   git clone https://github.com/HiyoRikaKU/Goose-Beak.git
-   cd Goose-Beak
-   scripts/build_app.sh
-   ```
+3. 第一次打開時，macOS 會說無法驗證這個 app，因為它沒有經過 Apple 公證，請到「系統設定 → 隱私權與安全性」，往下捲到「安全性」，按「強制打開」
 
-3. 放進「應用程式」
+### 自己編譯
 
-   ```bash
-   cp -R dist/鵝嘴.app /Applications/
-   ```
+需要 Xcode 26 以上，自己編譯的 app 不會被 macOS 擋下
+
+```bash
+git clone https://github.com/HiyoRikaKU/Goose-Beak.git
+cd Goose-Beak
+scripts/build_app.sh
+cp -R dist/鵝嘴.app /Applications/
+```
 
 ## 使用方式
 
